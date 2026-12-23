@@ -1,2 +1,2 @@
-# my-project
+# My-project
 Working
